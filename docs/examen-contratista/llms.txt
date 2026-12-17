@@ -1,6 +1,6 @@
 # Examen Contratista CA
 
-> Examen Contratista CA is an iPhone app by LAMA GROUP LLC that prepares applicants for the California contractor license Law and Business exam (CSLB), in English or Spanish: study by the 7 sections of CSLB's study guide, original practice questions each explained with the law it rests on, a mock exam weighted by section with a 3½-hour clock, math drills, an English-Spanish glossary and read-aloud. Offline, no account, collects no data. Free to start; one-time purchase for everything, no subscription. Independent: not affiliated with or endorsed by CSLB or PSI Exams; questions are original, not from the exam.
+> Examen Contratista CA is an iPhone and Android app by LAMA GROUP LLC that prepares applicants for the California contractor license Law and Business exam (CSLB), in English or Spanish: study by the 7 sections of CSLB's study guide, original practice questions each explained with the law it rests on, a mock exam weighted by section with a 3½-hour clock, math drills, an English-Spanish glossary and read-aloud. Offline, no account, collects no data. Free to start; one-time purchase for everything, no subscription. Independent: not affiliated with or endorsed by CSLB or PSI Exams; questions are original, not from the exam.
 
 ## Pages
 
