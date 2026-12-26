@@ -194,6 +194,8 @@ class Checker(HTMLParser):
 def check():
     problems = []
     for f in sorted(OUT.rglob("*.html")):
+        if re.fullmatch(r"google[0-9a-f]{16}\.html", f.name):
+            continue   # Search Console's ownership file: a line of text, not a page
         c = Checker()
         c.feed(f.read_text())
         rel = f.relative_to(OUT)
