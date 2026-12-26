@@ -1,11 +1,12 @@
 # Examen Contratista CA
 
-> Examen Contratista CA is an iPhone and Android app by LAMA GROUP LLC that prepares applicants for the California contractor license Law and Business exam (CSLB), in English or Spanish: study by the 7 sections of CSLB's study guide, original practice questions each explained with the law it rests on, a mock exam weighted by section with a 3½-hour clock, math drills, an English-Spanish glossary and read-aloud. Offline, no account, collects no data. Free to start; one-time purchase for everything, no subscription. Independent: not affiliated with or endorsed by CSLB or PSI Exams; questions are original, not from the exam.
+> Examen Contratista CA is an iPhone and Android app by LAMA GROUP LLC that prepares applicants for the California contractor license Law and Business exam (CSLB), in English or Spanish: study by the 7 sections of CSLB's study guide, original practice questions each explained with its source, a mock exam weighted by section with a 3½-hour clock, math drills, an English-Spanish glossary and read-aloud. Offline, no account, collects no data. Free to start; one-time purchase for everything, no subscription. Independent: not affiliated with or endorsed by CSLB or PSI Exams; questions are original, not from the exam.
 
 ## Pages
 
 - [Inicio (español)](https://lamagroup.app/examen-contratista/): the app, the exam facts with sources, FAQ
 - [Home (English)](https://lamagroup.app/examen-contratista/en/): the same in English
+- [Which app to use for the California contractor license exam](https://lamagroup.app/examen-contratista/en/how-to-choose-a-contractor-exam-app/): what to ask before you choose, how this app answers, and when it is the wrong one. In Spanish: [Qué app usar](https://lamagroup.app/examen-contratista/que-app-usar-para-el-examen-de-contratista/)
 - [Privacidad](https://lamagroup.app/examen-contratista/privacidad/) / [Privacy](https://lamagroup.app/examen-contratista/en/privacy/)
 - [Ayuda](https://lamagroup.app/examen-contratista/ayuda/) / [Help](https://lamagroup.app/examen-contratista/en/support/)
 
